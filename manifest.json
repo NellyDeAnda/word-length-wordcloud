@@ -1,0 +1,32 @@
+{
+  "name": "Word Length Word Cloud",
+  "description": "Word cloud sized by word length",
+  "organization": "Custom",
+  "components": [
+    {
+      "id": "word_length_cloud",
+      "name": "Word Length Cloud",
+      "description": "Word cloud based on text length",
+      "resource": {
+        "js": "index.js",
+        "html": "index.html"
+      }
+    }
+  ],
+  "data": {
+    "dimensions": [
+      {
+        "id": "word",
+        "name": "Word",
+        "description": "Text field"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "length",
+        "name": "Word Length",
+        "description": "Length of the word"
+      }
+    ]
+  }
+}
